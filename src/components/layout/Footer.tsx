@@ -76,9 +76,21 @@ export function Footer() {
           <p className="font-mono text-xs text-[var(--text-secondary)]">
             © 2026 {profileData.fullName}. {t.footer.rightsNote}
           </p>
-          <p className="font-mono text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]">
-            {t.footer.editionLabel}
-          </p>
+          <div className="flex items-center gap-3">
+            <p className="font-mono text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]">
+              {t.footer.editionLabel}
+            </p>
+            <a
+              href="https://itsyad.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Hidden gem: Back to Film Portfolio"
+              title="Hidden Gem"
+              className="font-mono text-sm text-[var(--text-secondary)] opacity-25 transition-opacity hover:opacity-100"
+            >
+              ·
+            </a>
+          </div>
         </div>
       </div>
     </footer>
