@@ -86,9 +86,9 @@ export function Footer() {
               rel="noopener noreferrer"
               aria-label="Hidden gem: Back to Film Portfolio"
               title="Hidden Gem"
-              className="font-mono text-sm text-[var(--text-secondary)] opacity-25 transition-opacity hover:opacity-100"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full font-mono text-base text-[var(--text-secondary)] opacity-45 transition-all hover:opacity-100 hover:text-[var(--accent)]"
             >
-              ·
+              ✦
             </a>
           </div>
         </div>
