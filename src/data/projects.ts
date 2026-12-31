@@ -1,3 +1,4 @@
+import { asset } from "@/lib/assetPath";
 import { ProjectCategoryId, ProjectItem, LocalizedText } from "@/types/portfolio";
 
 export const projectCategories: {
@@ -271,7 +272,7 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[UI SCREENSHOT — ML BuildLab]",
     screenshots: [
       {
-        src: "/images/projects/ml-buildlab.png",
+        src: asset("/images/projects/ml-buildlab.png"),
         caption: {
           id: "Halaman utama ML BuildLab dengan navigasi Home, Heroes, Items, Builds, dan Simulator.",
           en: "ML BuildLab landing view with Home, Heroes, Items, Builds, and Simulator navigation.",
@@ -430,14 +431,14 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[UI SCREENSHOT — FP_Tegraf Visualizer]",
     screenshots: [
       {
-        src: "/images/projects/fp-tegraf-knights-tour.png",
+        src: asset("/images/projects/fp-tegraf-knights-tour.png"),
         caption: {
           id: "Program 1: Knight's Tour Problem 8×8 dengan pilihan Open/Closed Tour dan kontrol kecepatan.",
           en: "Program 1: 8×8 Knight's Tour Problem with Open/Closed Tour mode and speed slider.",
         },
       },
       {
-        src: "/images/projects/fp-tegraf-lis.png",
+        src: asset("/images/projects/fp-tegraf-lis.png"),
         caption: {
           id: "Program 2: Longest Increasing Subsequence (LIS) dengan Decision Tree SVG.",
           en: "Program 2: Longest Increasing Subsequence (LIS) with SVG Decision Tree.",
@@ -517,7 +518,7 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[UI SCREENSHOT — Pathfinding Visualizer]",
     screenshots: [
       {
-        src: "/images/projects/pathfinding-visualizer.png",
+        src: asset("/images/projects/pathfinding-visualizer.png"),
         caption: {
           id: "Tampilan interaktif Pathfinding Visualizer dengan kontrol algoritma BFS/Dijkstra, mode gambar dinding, dan grid.",
           en: "Interactive Pathfinding Visualizer with BFS/Dijkstra selector, wall drawing mode, and live grid.",
@@ -598,14 +599,14 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[LIVE WEB — Lapola.id]",
     screenshots: [
       {
-        src: "/images/projects/lapola-id-landing.png",
+        src: asset("/images/projects/lapola-id-landing.png"),
         caption: {
           id: "Halaman Landing Lapola.id yang aktif di GitHub Pages.",
           en: "Live Lapola.id landing page hosted on GitHub Pages.",
         },
       },
       {
-        src: "/images/projects/lapola-id.png",
+        src: asset("/images/projects/lapola-id.png"),
         caption: {
           id: "Halaman Pemesanan (`homepage.html`) dengan unggah foto, filter visual, kalkulator harga, dan CTA WhatsApp.",
           en: "Order page (`homepage.html`) with photo upload, visual filter selector, price calculator, and WhatsApp CTA.",
@@ -688,7 +689,7 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[LIVE WEB — Pengelola Keuangan Bulanan]",
     screenshots: [
       {
-        src: "/images/projects/keuangan-bulanan.png",
+        src: asset("/images/projects/keuangan-bulanan.png"),
         caption: {
           id: "Tampilan langsung Pengelola Keuangan Bulanan di GitHub Pages (Transaksi, Ringkasan Saldo, Ekspor CSV/PDF, Reminder).",
           en: "Live Monthly Finance Manager on GitHub Pages (Ledger, Balance Summary, CSV/PDF Export, Reminders).",
@@ -1021,7 +1022,7 @@ export const projectsData: ProjectItem[] = [
     screenshotPlaceholder: "[EVIDENCE — BPC EI Innovative Series 2026]",
     screenshots: [
       {
-        src: "/images/achievements/bpc-ei-innovative-ub-2026.png",
+        src: asset("/images/achievements/bpc-ei-innovative-ub-2026.png"),
         caption: {
           id: "Sertifikat Partisipasi Business Plan Competition EI Innovative Series 2026 (Universitas Brawijaya).",
           en: "Certificate of Participation — Business Plan Competition EI Innovative Series 2026 (Universitas Brawijaya).",

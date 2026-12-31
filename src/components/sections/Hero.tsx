@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { asset } from "@/lib/assetPath";
 import { motion } from "framer-motion";
 import { ArrowDownRight, ArrowRight, MapPin } from "lucide-react";
 import { usePortfolio } from "@/components/providers/PortfolioProvider";
@@ -150,7 +151,7 @@ export function Hero() {
               <div className="relative z-10 border-2 border-[var(--border)] bg-[var(--surface)] brutal-shadow overflow-hidden">
                 <div className="relative aspect-[4/5] w-full bg-[var(--surface-muted)]">
                   <Image
-                    src="/images/profile/hero-portrait.jpg"
+                    src={asset("/images/profile/hero-portrait.jpg")}
                     alt={`${profileData.displayName} — ITS Surabaya`}
                     fill
                     priority

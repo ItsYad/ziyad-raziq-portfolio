@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { asset } from "@/lib/assetPath";
 import { usePortfolio } from "@/components/providers/PortfolioProvider";
 import { profileData } from "@/data/profile";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -32,7 +33,7 @@ export function About() {
               <div className="border-2 border-[var(--border)] bg-[var(--surface)] brutal-shadow overflow-hidden">
                 <div className="relative aspect-[4/5] w-full bg-[var(--surface-muted)]">
                   <Image
-                    src="/images/profile/about-editorial.jpg"
+                    src={asset("/images/profile/about-editorial.jpg")}
                     alt={`${profileData.displayName} — Editorial Portrait`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 420px"

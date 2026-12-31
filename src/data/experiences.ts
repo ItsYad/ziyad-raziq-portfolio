@@ -1,3 +1,4 @@
+import { asset } from "@/lib/assetPath";
 import {
   EntrepreneurshipVenture,
   MajorExperience,
@@ -68,24 +69,24 @@ export const majorExperiences: MajorExperience[] = [
     },
     logoPlaceholder: "[FLEXOO LOGO PLACEHOLDER]",
     imagePlaceholder: "[FLEXOO ACTIVITY PHOTO PLACEHOLDER]",
-    imagePath: "/images/documentation/team-gathering-1.jpg",
+    imagePath: asset("/images/documentation/team-gathering-1.jpg"),
     imagePaths: [
       {
-        src: "/images/documentation/team-gathering-1.jpg",
+        src: asset("/images/documentation/team-gathering-1.jpg"),
         caption: {
           id: "Kebersamaan tim dan rekan kolaborasi Flexoo / Informatika ITS.",
           en: "Team gathering with Flexoo / Informatics ITS colleagues.",
         },
       },
       {
-        src: "/images/documentation/team-gathering-2.jpg",
+        src: asset("/images/documentation/team-gathering-2.jpg"),
         caption: {
           id: "Sesi pertemuan tim akhir tahun — diskusi arah organisasi.",
           en: "Year-end team gathering — organizational alignment session.",
         },
       },
       {
-        src: "/images/documentation/team-gathering-3.jpg",
+        src: asset("/images/documentation/team-gathering-3.jpg"),
         caption: {
           id: "Dokumentasi foto bersama rekan tim.",
           en: "Team group documentation photo.",
@@ -122,31 +123,31 @@ export const majorExperiences: MajorExperience[] = [
     },
     logoPlaceholder: "[HMTC LOGO PLACEHOLDER]",
     imagePlaceholder: "[EDD HMTC PHOTO PLACEHOLDER]",
-    imagePath: "/images/experiences/edd-hmtc-kabiro.webp",
+    imagePath: asset("/images/experiences/edd-hmtc-kabiro.webp"),
     imagePaths: [
       {
-        src: "/images/experiences/edd-hmtc-kabiro.webp",
+        src: asset("/images/experiences/edd-hmtc-kabiro.webp"),
         caption: {
           id: "Head & Vice Head of R&D Bureau EDD HMTC ITS.",
           en: "Head & Vice Head of R&D Bureau, EDD HMTC ITS.",
         },
       },
       {
-        src: "/images/documentation/best-kabiro-ziyad.webp",
+        src: asset("/images/documentation/best-kabiro-ziyad.webp"),
         caption: {
           id: "Apresiasi Best Kabiro HMTC ITS (96,25%).",
           en: "HMTC ITS Best Bureau Head Award (96.25%).",
         },
       },
       {
-        src: "/images/documentation/edd-hmtc-1.webp",
+        src: asset("/images/documentation/edd-hmtc-1.webp"),
         caption: {
           id: "Publikasi Departemen Entrepreneurship Development HMTC.",
           en: "HMTC Entrepreneurship Development Department feature.",
         },
       },
       {
-        src: "/images/documentation/edd-hmtc-3.webp",
+        src: asset("/images/documentation/edd-hmtc-3.webp"),
         caption: {
           id: "Formasi penuh tim EDD HMTC ITS.",
           en: "Full EDD HMTC ITS team portrait.",
@@ -183,31 +184,31 @@ export const majorExperiences: MajorExperience[] = [
     },
     logoPlaceholder: "[TCATALYST LOGO PLACEHOLDER]",
     imagePlaceholder: "[TCATALYST PHOTO PLACEHOLDER]",
-    imagePath: "/images/experiences/tcatalyst-po.jpg",
+    imagePath: asset("/images/experiences/tcatalyst-po.jpg"),
     imagePaths: [
       {
-        src: "/images/experiences/tcatalyst-po.jpg",
+        src: asset("/images/experiences/tcatalyst-po.jpg"),
         caption: {
           id: "Wawancara #LifeatHMTC sebagai Project Officer TCatalyst.",
           en: "#LifeatHMTC interview as TCatalyst Project Officer.",
         },
       },
       {
-        src: "/images/documentation/tcatalyst-speaker-1.webp",
+        src: asset("/images/documentation/tcatalyst-speaker-1.webp"),
         caption: {
           id: "Publikasi Pemateri Business TCatalyst: Ziyad Raziq.",
           en: "Official TCatalyst Business Speaker reveal: Ziyad Raziq.",
         },
       },
       {
-        src: "/images/documentation/tcatalyst-1.jpg",
+        src: asset("/images/documentation/tcatalyst-1.jpg"),
         caption: {
           id: "Gagas Inovasi, Bidik Investasi di TCatalyst 2026.",
           en: "Innovate & Aim for Investment at TCatalyst 2026.",
         },
       },
       {
-        src: "/images/documentation/tcatalyst-4.jpg",
+        src: asset("/images/documentation/tcatalyst-4.jpg"),
         caption: {
           id: "Dokumentasi pelaksanaan acara dan panitia TCatalyst.",
           en: "TCatalyst event execution and committee documentation.",
@@ -244,17 +245,17 @@ export const majorExperiences: MajorExperience[] = [
     },
     logoPlaceholder: "[ILITS FORDA BATAM LOGO PLACEHOLDER]",
     imagePlaceholder: "[ILITS SPONSORSHIP PHOTO PLACEHOLDER]",
-    imagePath: "/images/experiences/ilits-sponsor.webp",
+    imagePath: asset("/images/experiences/ilits-sponsor.webp"),
     imagePaths: [
       {
-        src: "/images/experiences/ilits-sponsor.webp",
+        src: asset("/images/experiences/ilits-sponsor.webp"),
         caption: {
           id: "Meet Our Team Finance TERBITS 2026 — Head of Sponsor.",
           en: "Meet Our Team Finance TERBITS 2026 — Head of Sponsor.",
         },
       },
       {
-        src: "/images/documentation/terbits-visit-2025.jpg",
+        src: asset("/images/documentation/terbits-visit-2025.jpg"),
         caption: {
           id: "TERBITS / INI LHO ITS! Forda Batam 2025 — Staff Visit.",
           en: "TERBITS / INI LHO ITS! Forda Batam 2025 — Visit Staff.",
@@ -296,27 +297,27 @@ export const entrepreneurshipVentures: EntrepreneurshipVenture[] = [
     slides: [
       {
         type: "image",
-        src: "/images/documentation/starling-hmtc-1.jpg",
+        src: asset("/images/documentation/starling-hmtc-1.jpg"),
         caption: { id: "Slide 1 — Semester 1 Gabut? Jualan Aja!", en: "Slide 1 — Turning freshman spare time into a mobile coffee venture." },
       },
       {
         type: "image",
-        src: "/images/documentation/starling-hmtc-2.jpg",
+        src: asset("/images/documentation/starling-hmtc-2.jpg"),
         caption: { id: "Slide 2 — Konsep nostalgia radio tape & kaset pita.", en: "Slide 2 — Nostalgic cassette-radio differentiation." },
       },
       {
         type: "image",
-        src: "/images/documentation/starling-hmtc-3.jpg",
+        src: asset("/images/documentation/starling-hmtc-3.jpg"),
         caption: { id: "Slide 3 — Standar kebersihan & pengecekan kedaluwarsa.", en: "Slide 3 — Hygiene & expiry-date quality standards." },
       },
       {
         type: "image",
-        src: "/images/documentation/starling-hmtc-4.jpg",
+        src: asset("/images/documentation/starling-hmtc-4.jpg"),
         caption: { id: "Slide 4 — Operasional lapangan & pembelajaran bisnis.", en: "Slide 4 — Field operations and business lessons." },
       },
       {
         type: "image",
-        src: "/images/documentation/starling-hmtc-5.jpg",
+        src: asset("/images/documentation/starling-hmtc-5.jpg"),
         caption: { id: "Slide 5 — Penutup cerita bisnis Starling HMTC.", en: "Slide 5 — Closing Starling HMTC story." },
       },
     ],
@@ -352,37 +353,37 @@ export const entrepreneurshipVentures: EntrepreneurshipVenture[] = [
     slides: [
       {
         type: "image",
-        src: "/images/documentation/lapola-hmtc-1.jpg",
+        src: asset("/images/documentation/lapola-hmtc-1.jpg"),
         caption: { id: "Buletin HMTC Slide 1 — Cetak Foto Polaroid Estetik di Lapola.", en: "HMTC Bulletin Slide 1 — Aesthetic Polaroid Print at Lapola." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-hmtc-2.jpg",
+        src: asset("/images/documentation/lapola-hmtc-2.jpg"),
         caption: { id: "Buletin HMTC Slide 2 — About Me & perjalanan Lapola.", en: "HMTC Bulletin Slide 2 — About Me & Lapola story." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-hmtc-3.jpg",
+        src: asset("/images/documentation/lapola-hmtc-3.jpg"),
         caption: { id: "Buletin HMTC Slide 3 — Proses & kualitas cetak Instax.", en: "HMTC Bulletin Slide 3 — Instax printing process & quality." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-hmtc-4.jpg",
+        src: asset("/images/documentation/lapola-hmtc-4.jpg"),
         caption: { id: "Buletin HMTC Slide 4 — Strategi pemasaran & jangkauan.", en: "HMTC Bulletin Slide 4 — Marketing & customer reach." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-hmtc-5.jpg",
+        src: asset("/images/documentation/lapola-hmtc-5.jpg"),
         caption: { id: "Buletin HMTC Slide 5 — Penutup profil bisnis.", en: "HMTC Bulletin Slide 5 — Closing profile." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-order-instax.jpg",
+        src: asset("/images/documentation/lapola-order-instax.jpg"),
         caption: { id: "Hasil cetak nyata Instax Share SP-2 & kemasan order Lapola.", en: "Real Instax Share SP-2 prints & Lapola order packaging." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-testimonial.png",
+        src: asset("/images/documentation/lapola-testimonial.png"),
         caption: { id: "Testimoni pelanggan Lapola di Batam (@lapola.btm).", en: "Customer testimonial for Lapola Batam (@lapola.btm)." },
       },
     ],
@@ -416,27 +417,27 @@ export const entrepreneurshipVentures: EntrepreneurshipVenture[] = [
     slides: [
       {
         type: "image",
-        src: "/images/documentation/lapola-fteic-1.jpg",
+        src: asset("/images/documentation/lapola-fteic-1.jpg"),
         caption: { id: "Apresiasi Bisnis BEM FTEIC — Sampul Pebisnis Muda.", en: "BEM FTEIC Business Appreciation — Cover." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-fteic-2.jpg",
+        src: asset("/images/documentation/lapola-fteic-2.jpg"),
         caption: { id: "Introducing Lapola — Jasa cetak foto polaroid estetik.", en: "Introducing Lapola — Aesthetic polaroid printing." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-fteic-3.jpg",
+        src: asset("/images/documentation/lapola-fteic-3.jpg"),
         caption: { id: "Merintis Lapola sejak kelas 10 SMA (2019).", en: "Started Lapola in 10th grade (2019)." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-fteic-4.jpg",
+        src: asset("/images/documentation/lapola-fteic-4.jpg"),
         caption: { id: "Keunggulan produk dan pengalaman pelanggan.", en: "Product edge and customer experience." },
       },
       {
         type: "image",
-        src: "/images/documentation/lapola-fteic-5.jpg",
+        src: asset("/images/documentation/lapola-fteic-5.jpg"),
         caption: { id: "Penutup Apresiasi Bisnis BEM FTEIC ITS.", en: "Closing slide — BEM FTEIC Business Appreciation." },
       },
     ],
@@ -462,12 +463,12 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/schematics-bst-team.webp",
+        src: asset("/images/documentation/schematics-bst-team.webp"),
         caption: { id: "Publikasi tim BST Schematics ITS.", en: "Schematics ITS BST team publication." },
       },
       {
         type: "video",
-        src: "/videos/documentation/schematics-bst-team.mp4",
+        src: asset("/videos/documentation/schematics-bst-team.mp4"),
         caption: { id: "Video perkenalan tim BST Schematics.", en: "Schematics BST team intro video." },
       },
     ],
@@ -490,17 +491,17 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/schematics-bst-team.webp",
+        src: asset("/images/documentation/schematics-bst-team.webp"),
         caption: { id: "Meet Our Team Staff BST Schematics.", en: "Meet Our Team — Schematics BST Staff." },
       },
       {
         type: "video",
-        src: "/videos/documentation/schematics-bst-team.mp4",
+        src: asset("/videos/documentation/schematics-bst-team.mp4"),
         caption: { id: "Video perkenalan tim BST Schematics.", en: "Schematics BST team video." },
       },
       {
         type: "image",
-        src: "/images/achievements/schematics-bst-staff-2025.png",
+        src: asset("/images/achievements/schematics-bst-staff-2025.png"),
         caption: { id: "Sertifikat resmi Staff BST Schematics 2025.", en: "Official Schematics BST 2025 Staff Certificate." },
       },
     ],
@@ -523,7 +524,7 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/achievements/tutas-batch2-2025.png",
+        src: asset("/images/achievements/tutas-batch2-2025.png"),
         caption: { id: "Sertifikat Chief Marketing Officer TUTAS ITS Batch 2.", en: "Official CMO Certificate — TUTAS ITS Batch 2." },
       },
     ],
@@ -546,12 +547,12 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/terbits-visit-2025.jpg",
+        src: asset("/images/documentation/terbits-visit-2025.jpg"),
         caption: { id: "Publikasi Meet Our Team Event Visit TERBITS 2025.", en: "Meet Our Team — Event Visit TERBITS 2025." },
       },
       {
         type: "image",
-        src: "/images/achievements/ilits-visit-2025.png",
+        src: asset("/images/achievements/ilits-visit-2025.png"),
         caption: { id: "Sertifikat Staff Visit INI LHO ITS! 2025.", en: "Official INI LHO ITS! 2025 Visit Staff Certificate." },
       },
     ],
@@ -574,12 +575,12 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/schematics-nlc-2024.jpg",
+        src: asset("/images/documentation/schematics-nlc-2024.jpg"),
         caption: { id: "Dokumentasi lapangan panitia magang Schematics NLC 2024.", en: "On-site documentation — Schematics NLC 2024 intern committee." },
       },
       {
         type: "image",
-        src: "/images/achievements/schematics-nlc-magang-2024.png",
+        src: asset("/images/achievements/schematics-nlc-magang-2024.png"),
         caption: { id: "Sertifikat Panitia Magang Schematics NLC 2024.", en: "Official Schematics NLC 2024 Intern Certificate." },
       },
     ],
@@ -602,7 +603,7 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/ukm-softball-its.jpg",
+        src: asset("/images/documentation/ukm-softball-its.jpg"),
         caption: { id: "Dokumentasi latihan lapangan UKM Softball ITS.", en: "Field training documentation — ITS Softball Club." },
       },
     ],
@@ -625,7 +626,7 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/achievements/schematics-bst-seminar-2024.png",
+        src: asset("/images/achievements/schematics-bst-seminar-2024.png"),
         caption: { id: "Sertifikat Seminar Schematics BST 2024.", en: "Schematics BST 2024 Seminar Certificate." },
       },
     ],
@@ -648,7 +649,7 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/edd-hmtc-3.webp",
+        src: asset("/images/documentation/edd-hmtc-3.webp"),
         caption: { id: "Formasi tim Entrepreneurship Development Department HMTC ITS.", en: "EDD HMTC ITS full team portrait." },
       },
     ],
@@ -671,17 +672,17 @@ export const secondaryExperiences: SecondaryExperience[] = [
     media: [
       {
         type: "image",
-        src: "/images/documentation/osis-2023-2024.jpg",
+        src: asset("/images/documentation/osis-2023-2024.jpg"),
         caption: { id: "Koordinator Sarana Prasarana — Arkana Gardapati (2023–2024).", en: "Facilities & Infrastructure Coordinator — Arkana Gardapati (2023–2024)." },
       },
       {
         type: "image",
-        src: "/images/documentation/osis-2022-2023.webp",
+        src: asset("/images/documentation/osis-2022-2023.webp"),
         caption: { id: "Anggota Sekbid Seni dan Olahraga (2022–2023).", en: "Arts & Sports Division Member (2022–2023)." },
       },
       {
         type: "image",
-        src: "/images/achievements/osis-sman20-batam-2024.png",
+        src: asset("/images/achievements/osis-sman20-batam-2024.png"),
         caption: { id: "Sertifikat resmi Koordinator Sarana & Prasarana OSIS SMAN 20 Batam.", en: "Official OSIS SMAN 20 Batam Coordinator Certificate." },
       },
     ],
