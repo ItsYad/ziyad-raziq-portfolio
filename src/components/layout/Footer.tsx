@@ -76,7 +76,7 @@ export function Footer() {
           <p className="font-mono text-xs text-[var(--text-secondary)]">
             © 2026 {profileData.fullName}. {t.footer.rightsNote}
           </p>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-4">
             <p className="font-mono text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]">
               {t.footer.editionLabel}
             </p>
@@ -84,11 +84,9 @@ export function Footer() {
               href="https://itsyad.github.io/"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Hidden gem: Back to Film Portfolio"
-              title="Hidden Gem"
-              className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full font-mono text-base text-[var(--text-secondary)] opacity-45 transition-all hover:opacity-100 hover:text-[var(--accent)]"
+              className="inline-flex min-h-[44px] items-center font-mono text-xs font-semibold text-[var(--text-secondary)] underline underline-offset-4 transition-colors hover:text-[var(--accent)]"
             >
-              ✦
+              Mode cerita (Film)
             </a>
           </div>
         </div>
